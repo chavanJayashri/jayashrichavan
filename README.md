@@ -4,7 +4,7 @@
 <h3 align="center">AI & Data Science Student | Aspiring AI Engineer</h3>
 
 <p align="center">
-  <a href="YOUR_PORTFOLIO_LINK" target="_blank">
+  <a href="https://jayashrichavan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🌐_View_My_Portfolio-Visit_Website-00C853?style=for-the-badge" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/jayashri-chavan-897089395" target="_blank">
