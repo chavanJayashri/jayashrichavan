@@ -1,7 +1,6 @@
- 
-<h1 align="center">Hi 👋, I'm Jayashri Chavan</h1>
+# Hi 👋, I'm Jayashri Chavan
 
-<h3 align="center">AI & Data Science Student | Aspiring AI Engineer</h3>
+### AI & Data Science Student | Aspiring AI Engineer
 
 <p align="center">
   <a href="https://jayashrichavan.vercel.app" target="_blank">
@@ -38,9 +37,19 @@
 
 ## 🛠️ Technical Skills
 
+**Technologies Used in My Portfolio:**
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,vscode" alt="Technical Skills"/>
+  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML5 and CSS3"/>
 </p>
+
+- HTML5 – Website structure and semantic elements.
+- CSS3 – Styling, layouts, animations and responsive design.
+
+**Tools:**
+- Git
+- GitHub
+- VS Code
 
 ## 📚 Currently Learning
 
@@ -58,18 +67,30 @@ Savitribai Phule Pune University (SPPU)
 
 2025
 
-## 📄 Resume
+## 🌐 Featured Project – Personal Portfolio
 
-<p>
-  <a href="YOUR_RESUME_LINK_HERE" target="_blank">
-    <img src="https://img.shields.io/badge/Download_My_Resume-4285F4?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/>
-  </a>
-</p>
+A personal portfolio website designed and developed using only HTML5 and CSS3.
+
+**Features:**
+- Modern dark-themed interface.
+- Responsive website layout.
+- About Me section.
+- Technical Skills section.
+- Education section.
+- Contact information.
+- CSS-based visual elements and animations.
+
+**Explore the Project:**
+
+- 🌐 [Live Portfolio](https://jayashrichavan.vercel.app/)
+- 💻 [GitHub Repository](https://github.com/chavanJayashri/jayashrichavan)
+
 
 ## 📫 Connect With Me
 
 - **Email:** [chavanjayashri06@gmail.com](mailto:chavanjayashri06@gmail.com)
 - **LinkedIn:** [Jayashri Chavan](https://www.linkedin.com/in/jayashri-chavan-897089395)
+- **Portfolio:** [jayashrichavan.vercel.app](https://jayashrichavan.vercel.app)
 - **Location:** Nashik, Maharashtra, India
 
 ---
